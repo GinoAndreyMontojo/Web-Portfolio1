@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gino Andrey Montojo | IT Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav id="navbar">
+        <div class="logo">IT.Cyber</div>
+        <ul class="nav-links">
+            <li><a href="#home">home</a></li>
+            <li><a href="#about">about</a></li>
+            <li><a href="#skills">skills</a></li>
+            <li><a href="#projects">experience</a></li>
+            <li><a href="#contact">contact</a></li>
+        </ul>
+        <div class="controls">
+            <button class="icon-btn" onclick="toggleTheme()">
+                <i class="fas fa-moon"></i>
+            </button>
+            <div class="color-picker">
+                <button class="icon-btn" onclick="toggleColorPicker()">
+                    <i class="fas fa-palette"></i>
+                </button>
+                <div class="color-options" id="colorOptions">
+                    <div class="color-option" style="background: #00ff88;" onclick="changeAccent('#00ff88', '#00cc6f')"></div>
+                    <div class="color-option" style="background: #667eea;" onclick="changeAccent('#667eea', '#5a67d8')"></div>
+                    <div class="color-option" style="background: #f093fb;" onclick="changeAccent('#f093fb', '#c471ed')"></div>
+                    <div class="color-option" style="background: #4facfe;" onclick="changeAccent('#4facfe', '#00f2fe')"></div>
+                    <div class="color-option" style="background: #43e97b;" onclick="changeAccent('#43e97b', '#38f9d7')"></div>
+                    <div class="color-option" style="background: #fa709a;" onclick="changeAccent('#fa709a', '#fee140')"></div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <span class="hero-tag"><i class="fas fa-graduation-cap"></i> Fresh IT Graduate</span>
+                <h1 class="hero-title">
+                    Hi, I'm<br>
+                    <span class="gradient-text">Gino Andrey</span><br>
+                    Montojo
+                </h1>
+                <p class="hero-subtitle">
+                    BS Information Technology graduate with hands-on experience in technical support, 
+                    IT maintenance, and government internship programs. Ready to contribute and grow in dynamic IT environments.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">
+                        <i class="fas fa-envelope"></i> Get in touch
+                    </button>
+                    <button class="btn-secondary" onclick="document.getElementById('projects').scrollIntoView({behavior: 'smooth'})">
+                        <i class="fas fa-folder-open"></i> View Experience
+                    </button>
+                </div>
+            </div>
+
+            <div class="hero-image-container">
+                <div class="image-wrapper">
+                    <div class="image-with-stroke" id="profileImage"></div>
+                    <div class="image-glow"></div>
+                    <div class="code-decoration code-decoration-1">&lt;profile /&gt;</div>
+                    <div class="code-decoration code-decoration-2">// gino_montojo.jpg</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="section-header">
+            <span class="section-tag">// about</span>
+            <h2 class="section-title">Who I Am</h2>
+            <p class="section-subtitle">
+                BS Information Technology graduate from Computer Communication Development Institute with 
+                practical experience through government internship programs and service industry work. 
+                Skilled in preventive maintenance, troubleshooting, and technical documentation. 
+                Eager to apply my technical knowledge and problem-solving skills to real-world IT challenges.
+            </p>
+        </div>
+
+        <div class="terminal-window">
+            <div class="terminal-header">
+                <div class="terminal-dot dot-red"></div>
+                <div class="terminal-dot dot-yellow"></div>
+                <div class="terminal-dot dot-green"></div>
+            </div>
+            <div class="terminal-content">
+                <div class="terminal-line">
+                    <span class="terminal-prompt">$</span>
+                    <span class="terminal-command"> cat profile.txt</span>
+                </div>
+                <div class="terminal-line" style="color: var(--text-secondary);">
+                    <i class="fas fa-graduation-cap"></i> BS Information Technology (2021-2025)
+                </div>
+                <div class="terminal-line" style="color: var(--text-secondary);">
+                    <i class="fas fa-briefcase"></i> Government Internship at Philippine Information Agency RO V
+                </div>
+                <div class="terminal-line" style="color: var(--text-secondary);">
+                    <i class="fas fa-tools"></i> Experience in Technical Support & IT Maintenance
+                </div>
+                <div class="terminal-line" style="color: var(--text-secondary);">
+                    <i class="fas fa-certificate"></i> TESDA NC II, Google IT Support, Cisco & DICT Certifications
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="section-header">
+            <span class="section-tag">// expertise</span>
+            <h2 class="section-title">Technical Skills</h2>
+        </div>
+
+        <div class="skills-grid">
+            <div class="skill-card">
+                <div class="skill-header">
+                    <div class="skill-icon"><i class="fas fa-headset"></i></div>
+                    <h3 class="skill-title">Technical Support</h3>
+                </div>
+                <p class="skill-description">
+                    Troubleshooting hardware and software issues, providing user assistance and IT support.
+                </p>
+                <div class="tech-stack">
+                    <div>
+                        <div class="tech-item">
+                            <span class="tech-name">Windows OS Troubleshooting</span>
+                            <span class="tech-level">Proficient</span>
+                        </div>
+                        <div class="tech-bar">
+                            <div class="tech-progress" data-width="85%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="tech-item">
+                            <span class="tech-name">Hardware Diagnostics</span>
+                            <span class="tech-level">Intermediate</span>
+                        </div>
+                        <div class="tech-bar">
+                            <div class="tech-progress" data-width="78%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="tech-item">
+                            <span class="tech-name">Remote Support Tools</span>
+                            <span class="tech-level">Proficient</span>
+                        </div>
+                        <div class="tech-bar">
+                            <div class="tech-progress" data-width="80%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-header">
+                    <div class="skill-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3 class="skill-title">Cybersecurity</h3>
+                </div>
+                <p class="skill-description">
+                    Understanding security fundamentals, threat detection, and security best practices.
+                </p>
+                <div class="tech-stack">
+                    <div>
+                        <div class="tech-item">
+                            <span class="tech-name">Security Principles</span>
+                            <span class="tech-level">Intermediate</span>
+                        </div>
+                        <div class="tech-bar">
+                            <div class="tech-progress" data-width="82%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="tech-item">
+                            <span class="tech-name">Network Security Basics</span>
+                            <span class="tech-level">Intermediate</span>
+                        </div>
+                        <div class="tech-bar">
+                            <div class="tech-progress" data-width="75%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="tech-item">
+                            <span class="tech-name">Vulnerability Assessment</span>
+                            <span class="tech-level">Learning</span>
+                        </div>
+                        <div class="tech-bar">
+                            <div class="tech-progress" data-width="70%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-header">
+                    <div class="skill-icon"><i class="fas fa-network-wired"></i></div>
+                    <h3 class="skill-title">Networking</h3>
+                </div>
+                <p class="skill-description">
+                    Foundational knowledge in network configuration, protocols, and administration.
+                </p>
+                <div class="tech-stack">
+                    <div>
+                        <div class="tech-item">
+                            <span class="tech-name">TCP/IP & Network Protocols</span>
+                            <span class="tech-level">Intermediate</span>
+                        </div>
+                        <div class="tech-bar">
+                            <div class="tech-progress" data-width="80%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="tech-item">
+                            <span class="tech-name">Router & Switch Config</span>
+                            <span class="tech-level">Basic</span>
+                        </div>
+                        <div class="tech-bar">
+                            <div class="tech-progress" data-width="72%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="tech-item">
+                            <span class="tech-name">Network Troubleshooting</span>
+                            <span class="tech-level">Intermediate</span>
+                        </div>
+                        <div class="tech-bar">
+                            <div class="tech-progress" data-width="78%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-header">
+                    <div class="skill-icon"><i class="fas fa-database"></i></div>
+                    <h3 class="skill-title">IT Fundamentals</h3>
+                </div>
+                <p class="skill-description">
+                    Core IT knowledge including systems administration and basic programming.
+                </p>
+                <div class="tech-stack">
+                    <div>
+                        <div class="tech-item">
+                            <span class="tech-name">Windows Server Basics</span>
+                            <span class="tech-level">Intermediate</span>
+                        </div>
+                        <div class="tech-bar">
+                            <div class="tech-progress" data-width="75%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="tech-item">
+                            <span class="tech-name">Linux Command Line</span>
+                            <span class="tech-level">Basic</span>
+                        </div>
+                        <div class="tech-bar">
+                            <div class="tech-progress" data-width="68%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="tech-item">
+                            <span class="tech-name">Python Scripting</span>
+                            <span class="tech-level">Basic</span>
+                        </div>
+                        <div class="tech-bar">
+                            <div class="tech-progress" data-width="65%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="section-header">
+            <span class="section-tag">// experience</span>
+            <h2 class="section-title">Work Experience</h2>
+            <p class="section-subtitle">
+                Hands-on experience in technical support, IT maintenance, and customer service 
+                across government and private sector organizations.
+            </p>
+        </div>
+
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                    <i class="fas fa-landmark"></i>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Government Internship Program</h3>
+                    <p class="project-description">
+                        Philippine Information Agency Regional Office V (Jul 2025 - Dec 2025). 
+                        Developed Excel-based ICT maintenance tracking system, performed preventive maintenance 
+                        on office equipment, and managed technical support scheduling.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">ICT Maintenance</span>
+                        <span class="tech-tag">Excel Systems</span>
+                        <span class="tech-tag">Technical Documentation</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                    <i class="fas fa-leaf"></i>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">On-The-Job Trainee</h3>
+                    <p class="project-description">
+                        Provincial Environment and Natural Resources - Albay (Aug 2024 - Dec 2024). 
+                        Provided technical support for hardware/software issues, assisted with office workflow, 
+                        document management, and client payment processing.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Technical Support</span>
+                        <span class="tech-tag">System Troubleshooting</span>
+                        <span class="tech-tag">Office Administration</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                    <i class="fas fa-utensils"></i>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Service Crew</h3>
+                    <p class="project-description">
+                        TOPSERVE Solutions Incorporated (Jun 2023 - Dec 2024). 
+                        Delivered excellent customer service, managed orders and payments, 
+                        and collaborated with team members to maintain high service standards.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Customer Service</span>
+                        <span class="tech-tag">Team Collaboration</span>
+                        <span class="tech-tag">Problem Resolution</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="contact-section">
+            <span class="section-tag">// contact</span>
+            <h2 class="section-title">Let's Connect</h2>
+            <p class="section-subtitle" style="margin: 0 auto 3rem;">
+                I'm actively looking for opportunities in technical support and cybersecurity. 
+                Feel free to reach out if you'd like to discuss potential opportunities or collaborations.
+            </p>
+
+            <form class="contact-form" onsubmit="handleSubmit(event)">
+                <div class="form-group">
+                    <label for="name"><i class="fas fa-user"></i> Name</label>
+                    <input type="text" id="name" required placeholder="Example Name">
+                </div>
+                <div class="form-group">
+                    <label for="email"><i class="fas fa-envelope"></i> Email</label>
+                    <input type="email" id="email" required placeholder="name@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="message"><i class="fas fa-comment"></i> Message</label>
+                    <textarea id="message" rows="6" required placeholder="Your message here..."></textarea>
+                </div>
+                <button type="submit" class="btn-primary" style="width: 100%;">
+                    <i class="fas fa-paper-plane"></i> Send Message
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
